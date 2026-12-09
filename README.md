@@ -6,7 +6,7 @@
 
 ![Shanghai Yuyuan Huxinting & Nine-Turn Bridge](docs/preview_huxinting.jpg)
 
-![Shanghai Yuyuan Central Plaza Lanterns & Lion Dance FPV](docs/preview_fpv_plaza.jpg)
+![Shanghai Yuyuan Lantern Sea Aerial Overview & Lujiazui Skyline](docs/preview_aerial_overview.jpg)
 
 ---
 
