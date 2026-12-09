@@ -4,6 +4,10 @@
 
 > Open-source 3D scene of the Shanghai Yuyuan Lantern Festival & Bund Night Skyline built from scratch in Blender 5.2 LTS (Cycles) using a **Gemini 4 Neon Swarm**, featuring traditional Ming-Qing architecture, illuminated zigong dragon/lotus/fish lanterns, folk lion/dragon dance performers, festival crowds, fireworks, and a 1000-frame cinema FPV camera rig.
 
+![Shanghai Yuyuan Huxinting & Nine-Turn Bridge](docs/preview_huxinting.jpg)
+
+![Shanghai Yuyuan Central Plaza Lanterns & Lion Dance FPV](docs/preview_fpv_plaza.jpg)
+
 ---
 
 ## 场景亮点
@@ -73,7 +77,32 @@ blender --background shanghai_yuyuan_lantern_festival.blend --python restore_ass
 - **代码脚本**（`render_colab.py`、`restore_assets.py`）：[MIT License](./LICENSE)
 - **3D 场景模型**（`shanghai_yuyuan_lantern_festival.blend`）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)（允许商用、修改与二次创作，需保留原作者署名）
 
-### 第三方开源资产署名
+### 第三方开源资产署名与免责说明
 
 - 天空 HDRI（`HDRI_Yuyuan_Yuanxiao_BlueHour`）：来自 [Poly Haven](https://polyhaven.com/)（CC0 公有领域）。
 - 外围城市建筑轮廓数据：Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors（ODbL）。
+- **现实地标免责提示**：CC BY 4.0 许可覆盖本作者原创的 3D 网格与材质代码本身；若用于商业广告、游戏或影视发行且涉及现实世界古建/商铺牌匾、地标外观或第三方商标权，请使用者自行向对应权利人获取许可。
+
+---
+
+## AI 蜂群 3D 造城开源三部曲
+
+本项目属于 **Gemini 4 Neon 蜂群 3D 造城系列**，全部三座城市纯净版均已开源，欢迎 Star 收藏：
+
+- 🏙️ **上海陆家嘴 + 外滩**：[jazzenchen/shanghai-3d-blender](https://github.com/jazzenchen/shanghai-3d-blender)
+- 🎆 **新加坡滨海湾烟花灯光秀**：[jazzenchen/singapore-3d-blender](https://github.com/jazzenchen/singapore-3d-blender)
+- 🏮 **上海豫园元宵灯会（本仓库）**：[jazzenchen/yuyuan-lantern-festival-3d](https://github.com/jazzenchen/yuyuan-lantern-festival-3d)
+
+---
+
+## 想学会从零造出万灯古建、7,323 千人千面人群与 UE5 / V2V 管线？
+
+本仓库开源的是**最终成品 `.blend` 场景与一键渲染脚本**，供大家免费打开拆解与出片。
+
+如果你希望系统掌握背后的 **AI 蜂群 3D 生产工作流**——涵盖明清飞檐古建参数化、丝绸灯笼与 7,323 名哑光冬装人群引擎、俯视手绘 FPV 运镜避障、无本地显卡租卡与 16-bit EXR 一底多洗、UE 5.8.4 Lumen 提速 25× 跨引擎桥接及 3D+Flow Cryptomatte 手术级合成，欢迎查看配套的**模块化实战教程 + 3 套开箱即用 Agent Skill**：
+
+👉 **关注作者 & 获取完整教程 / Skill 套装**：
+- **X (Twitter)**：[@Jazzen_Chen](https://x.com/Jazzen_Chen)
+- **小红书**：`【填入你的小红书号 / 主页链接】`（主页店铺可直接获取完整教程与 Skill）
+- **抖音**：`【填入你的抖音号】`
+- **完整深度复盘长文**：`【发布后填入长文链接】`
